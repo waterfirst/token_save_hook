@@ -1,0 +1,18 @@
+{
+  "hooks": [
+    {
+      "name": "token-saving-coding-defaults",
+      "description": "Apply token-efficient coding defaults before coding work.",
+      "event": "SessionStart",
+      "enabled": true,
+      "prompt": "For coding tasks, use token-efficient defaults: read only files relevant to the current task, avoid rewriting unchanged files, prefer minimal patches, avoid repeating complete source files unless required, summarize changes and verification briefly. In React projects, prefer TypeScript, Redux Toolkit with hooks, useAppSelector/useAppDispatch, and RTK Query for ordinary API calls. Follow project-local AGENTS.md, PLAN.md, README.md, SKILL.md, or docs/ai_coding_rules.md when present."
+    },
+    {
+      "name": "token-saving-before-tool-use",
+      "description": "Remind Codex to keep file and command usage scoped.",
+      "event": "PreToolUse",
+      "enabled": true,
+      "prompt": "Before using a tool, keep the action scoped: inspect only relevant files, avoid broad recursive scans unless needed, prefer rg for search, and do not run status/diff repeatedly."
+    }
+  ]
+}
