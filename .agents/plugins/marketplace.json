@@ -5,7 +5,7 @@
     {
       "name": "token-saving-hooks",
       "description": "Token-saving coding rules, pre-tool hooks, and defaults for Codex",
-      "path": "./plugins/token-saving-hooks"
+      "source": "./plugins/token-saving-hooks"
     }
   ]
 }
