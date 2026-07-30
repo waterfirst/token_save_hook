@@ -1,0 +1,11 @@
+{
+  "name": "token-save-hook",
+  "description": "Codex token saving hooks and plugin marketplace repository",
+  "plugins": [
+    {
+      "name": "token-saving-hooks",
+      "description": "Token-saving coding rules, pre-tool hooks, and defaults for Codex",
+      "path": "./plugins/token-saving-hooks"
+    }
+  ]
+}
